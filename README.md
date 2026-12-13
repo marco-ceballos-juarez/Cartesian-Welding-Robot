@@ -175,7 +175,7 @@ The development of the platform involves several interconnected areas:
 Project images, CAD renders, simulation videos, and experimental demonstrations will be added as development progresses.
 
 <p align="center">
-  <img src="docs/media/robot_isometric.png" alt="Robot CAD Isometric View" width="75%">
+  <img src="mechanical/07_Media/ASM_000_CARTESIAN_ROBOT_ISO.png" alt="Robot CAD Isometric View" width="75%">
 </p>
 
 <p align="center">
