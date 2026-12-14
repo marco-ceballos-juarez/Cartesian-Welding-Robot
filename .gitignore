@@ -124,6 +124,7 @@ credentials/
 # Carpetas que no se deben subir a GitHub
 Imagenes/
 Archivos/
+.history/
 
 *SAVE-ERROR
 *.no
